@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write the one-sentence instant-noodle upgrade entry."""
+"""Write the one-sentence instant-noodle upgrade entry.
+
+The competition allows at most 180 characters, so the entry is validated
+before writing: it must be non-empty, within the limit, and a single
+sentence (no line breaks) so the output file stays exactly one line.
+"""
 
 import os
 
@@ -10,9 +15,15 @@ ENTRY = (
 )
 
 
+def validate_entry(entry: str) -> None:
+    """Raise AssertionError if *entry* breaks the competition rules."""
+    assert entry.strip(), "entry must not be empty or only whitespace"
+    assert 1 <= len(entry) <= 180, f"entry must be 1-180 chars, got {len(entry)}"
+    assert "\n" not in entry and "\r" not in entry, "entry must be one line"
+
+
 def main() -> None:
-    assert 1 <= len(ENTRY) <= 180, f"entry must be 1-180 chars, got {len(ENTRY)}"
-    assert ENTRY.strip(), "entry must not be only whitespace"
+    validate_entry(ENTRY)
 
     output_path = "/output/entry.txt"
     try:

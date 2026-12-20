@@ -1,7 +1,8 @@
 # Garlic-Chili Oil Bloom
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--bryanphan--one--packet--one--genius--upgrade--2ed9c040-blue)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
-[![repo](https://img.shields.io/badge/GitHub-heruruben--hub%2Fone--packet--upgrade--20261220-black)](https://github.com/heruruben-hub/one-packet-upgrade-20261220)
+[![make.fun · u-bryanphan-one-packet-one-genius-upgrade-2ed9c040](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/heruruben-hub/one-packet-upgrade-20261220/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/heruruben-hub/one-packet-upgrade-20261220/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
 Entry for the make.fun competition `u-bryanphan-one-packet-one-genius-upgrade-2ed9c040`, from the repository `heruruben-hub/one-packet-upgrade-20261220`.
 
